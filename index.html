@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart | Modern E-commerce Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">SwiftCart</div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#features">Features</a>
+      </nav>
+      <button id="cart-toggle" class="cart-button">Cart (<span id="cart-count">0</span>)</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Everything you need, delivered fast.</h1>
+          <p>Browse popular products, add items to your cart, and checkout with a clean one-page shopping experience.</p>
+          <a class="cta" href="#products">Shop now</a>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <article>
+          <h3>Fast shipping</h3>
+          <p>Get your order in 24-48 hours for selected areas.</p>
+        </article>
+        <article>
+          <h3>Secure payment</h3>
+          <p>Encrypted checkout flow with trusted gateways.</p>
+        </article>
+        <article>
+          <h3>Easy returns</h3>
+          <p>Hassle-free return process in just a few clicks.</p>
+        </article>
+      </section>
+
+      <section id="products" class="products">
+        <h2>Featured Products</h2>
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+    </main>
+
+    <aside id="cart-panel" class="cart-panel hidden" aria-live="polite">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+      <button id="checkout-button" class="checkout">Checkout</button>
+      <p id="checkout-message" class="checkout-message"></p>
+    </aside>
+
+    <footer class="site-footer">
+      <p>© 2026 SwiftCart Demo. Built for learning purposes.</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
